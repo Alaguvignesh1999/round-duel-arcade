@@ -1,0 +1,232 @@
+[
+  {
+    "id": "youtube",
+    "subject": "YouTube",
+    "source": "Video",
+    "trueHex": "#FF0000",
+    "accent": "#ff4d4f",
+    "stageGlow": "#641111",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/youtube.svg"
+  },
+  {
+    "id": "spotify",
+    "subject": "Spotify",
+    "source": "Music",
+    "trueHex": "#1ED760",
+    "accent": "#20d66f",
+    "stageGlow": "#123724",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/spotify.svg"
+  },
+  {
+    "id": "netflix",
+    "subject": "Netflix",
+    "source": "Streaming",
+    "trueHex": "#E50914",
+    "accent": "#e83b44",
+    "stageGlow": "#521319",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/netflix.svg"
+  },
+  {
+    "id": "dropbox",
+    "subject": "Dropbox",
+    "source": "Cloud",
+    "trueHex": "#0061FF",
+    "accent": "#4f88ff",
+    "stageGlow": "#16274e",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/generated/raw/dropbox.svg"
+  },
+  {
+    "id": "figma",
+    "subject": "Figma",
+    "source": "Design",
+    "trueHex": "#F24E1E",
+    "accent": "#ff7b42",
+    "stageGlow": "#4e261b",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/figma.svg"
+  },
+  {
+    "id": "facebook",
+    "subject": "Facebook",
+    "source": "Social",
+    "trueHex": "#1877F2",
+    "accent": "#5a97ff",
+    "stageGlow": "#1a315a",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/facebook.svg"
+  },
+  {
+    "id": "mcdonalds",
+    "subject": "McDonald's",
+    "source": "Fast food",
+    "trueHex": "#FFC72C",
+    "accent": "#ffc93e",
+    "stageGlow": "#654916",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/mcdonalds.svg"
+  },
+  {
+    "id": "hsbc",
+    "subject": "HSBC",
+    "source": "Banking",
+    "trueHex": "#DB0011",
+    "accent": "#ef4855",
+    "stageGlow": "#4f131b",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/hsbc.svg"
+  },
+  {
+    "id": "apple",
+    "subject": "Apple",
+    "source": "Technology",
+    "trueHex": "#000000",
+    "accent": "#a0a6b3",
+    "stageGlow": "#34363f",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/apple.svg"
+  },
+  {
+    "id": "airbnb",
+    "subject": "Airbnb",
+    "source": "Travel",
+    "trueHex": "#FF5A5F",
+    "accent": "#ff7d82",
+    "stageGlow": "#52232b",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/airbnb.svg"
+  },
+  {
+    "id": "ryanair",
+    "subject": "Ryanair",
+    "source": "Airline",
+    "trueHex": "#214198",
+    "accent": "#4b72cc",
+    "stageGlow": "#18284a",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/ryanair.svg"
+  },
+  {
+    "id": "singapore_airlines",
+    "subject": "Singapore Airlines",
+    "source": "Airline",
+    "trueHex": "#FCB130",
+    "accent": "#f4c962",
+    "stageGlow": "#4a3916",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/sia.svg"
+  },
+  {
+    "id": "deloitte",
+    "subject": "Deloitte",
+    "source": "Consulting",
+    "trueHex": "#86BC24",
+    "accent": "#98cf38",
+    "stageGlow": "#30461b",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/deloitte.svg"
+  },
+  {
+    "id": "ey",
+    "subject": "EY",
+    "source": "Consulting",
+    "trueHex": "#FFE600",
+    "accent": "#fff04c",
+    "stageGlow": "#534e12",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/ey.svg"
+  },
+  {
+    "id": "kpmg",
+    "subject": "KPMG",
+    "source": "Consulting",
+    "trueHex": "#003087",
+    "accent": "#3d67b6",
+    "stageGlow": "#18294d",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/kpmg.svg"
+  },
+  {
+    "id": "pwc",
+    "subject": "PwC",
+    "source": "Consulting",
+    "trueHex": "#FD5108",
+    "accent": "#eb6f2d",
+    "stageGlow": "#4b2718",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/pwc-2025.svg"
+  },
+  {
+    "id": "mckinsey",
+    "subject": "McKinsey & Company",
+    "source": "Consulting",
+    "trueHex": "#24477F",
+    "accent": "#4e8ad0",
+    "stageGlow": "#1b3355",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/mckinsey.svg"
+  },
+  {
+    "id": "bain",
+    "subject": "Bain & Company",
+    "source": "Consulting",
+    "trueHex": "#CB2026",
+    "accent": "#ef5a63",
+    "stageGlow": "#4d1f24",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/bain.svg"
+  },
+  {
+    "id": "bcg",
+    "subject": "Boston Consulting Group",
+    "source": "Consulting",
+    "trueHex": "#00522E",
+    "accent": "#2da462",
+    "stageGlow": "#1b412b",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/bcg.svg"
+  },
+  {
+    "id": "nhs",
+    "subject": "NHS",
+    "source": "Health",
+    "trueHex": "#005EB8",
+    "accent": "#4183d1",
+    "stageGlow": "#18314d",
+    "assetBg": "#ffffff",
+    "assetPath": "/assets/logo-review/raw/nhs.svg"
+  },
+  {
+    "id": "flag_uk",
+    "subject": "United Kingdom",
+    "source": "Flag",
+    "trueHex": "#012169",
+    "accent": "#4463ab",
+    "stageGlow": "#182744",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/flag_uk.svg"
+  },
+  {
+    "id": "flag_singapore",
+    "subject": "Singapore",
+    "source": "Flag",
+    "trueHex": "#EF3340",
+    "accent": "#f26a73",
+    "stageGlow": "#4e2028",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/flag_singapore.svg"
+  },
+  {
+    "id": "flag_malaysia",
+    "subject": "Malaysia",
+    "source": "Flag",
+    "trueHex": "#012A87",
+    "accent": "#3f68bf",
+    "stageGlow": "#18294b",
+    "assetBg": null,
+    "assetPath": "/assets/logo-review/generated/raw/flag_malaysia.svg"
+  }
+]

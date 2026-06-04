@@ -1,0 +1,24 @@
+<svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="my-clip">
+          <rect x="2.2" y="4.4" width="19.6" height="15.2" rx="1.2"/>
+        </clipPath>
+      </defs>
+      <rect width="24" height="24" rx="6" fill="#f2f5fb"/>
+      <g clip-path="url(#my-clip)">
+        <rect x="2.2" y="4.4" width="19.6" height="15.2" fill="#ffffff"/>
+        <g fill="#D22630">
+          <rect x="2.2" y="4.4" width="19.6" height="1.09"/>
+          <rect x="2.2" y="6.58" width="19.6" height="1.09"/>
+          <rect x="2.2" y="8.76" width="19.6" height="1.09"/>
+          <rect x="2.2" y="10.94" width="19.6" height="1.09"/>
+          <rect x="2.2" y="13.12" width="19.6" height="1.09"/>
+          <rect x="2.2" y="15.3" width="19.6" height="1.09"/>
+          <rect x="2.2" y="17.48" width="19.6" height="1.09"/>
+        </g>
+        <rect x="2.2" y="4.4" width="9.1" height="8.75" fill="#7f8796" data-target="true"/>
+        <circle cx="6.35" cy="8.48" r="2.15" fill="#FFCD00"/>
+        <circle cx="6.95" cy="8.48" r="1.72" fill="#7f8796" data-target="true"/>
+        <path d="m9.2 6.55.38 1.08 1.14.02-.9.69.34 1.1-.96-.64-.95.64.33-1.1-.88-.69 1.12-.02.38-1.08Z" fill="#FFCD00"/>
+      </g>
+    </svg>

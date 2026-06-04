@@ -1,0 +1,13 @@
+<svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="uk-clip">
+          <rect x="2.4" y="4.2" width="19.2" height="15.6" rx="1.2"/>
+        </clipPath>
+      </defs>
+      <rect width="24" height="24" rx="6" fill="#f2f5fb"/>
+      <g clip-path="url(#uk-clip)">
+        <rect x="2.4" y="4.2" width="19.2" height="15.6" fill="#012169" data-target="true"/>
+        <path d="M2.4 5.3 8.2 9.95V4.2h3.6v5.75l5.8-5.75h3.95l-6.9 5.58h6.9v4.4h-6.9l6.9 5.62h-3.95l-5.8-5.8v5.8H8.2v-5.8l-5.8 5.8H-1.6l6.95-5.62H2.4v-4.4h2.95L-1.6 4.2h4Z" fill="#ffffff"/>
+        <path d="M10.1 4.2h1.8v6.65h9.7v2.25h-9.7v6.7h-1.8v-6.7H2.4v-2.25h7.7V4.2Zm-7.7 0 7.12 5.75H8.1L2.4 5.4V4.2Zm19.2 0-7.15 5.75h-1.4l7.1-5.75h1.45ZM2.4 19.8l7.12-5.8H8.1l-5.7 4.65v1.15Zm19.2 0-7.15-5.8h-1.4l7.1 5.8h1.45Z" fill="#C8102E"/>
+      </g>
+    </svg>

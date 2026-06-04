@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Round Duel Arcade</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <section class="hero">
+      <p class="eyebrow">Separate multiplayer lab</p>
+      <h1>Round Duel Arcade</h1>
+      <p class="lede">A reusable 2-player PartyKit foundation for round-based games. Logo Tone is the first cabinet.</p>
+      <div class="hero-meta">
+        <span id="room-label">----</span>
+        <span id="game-label">Logo Tone</span>
+        <span id="role-label">SP</span>
+      </div>
+      <div id="stage" class="stage"></div>
+      <div id="reveal-panel" class="reveal hidden"></div>
+      <div id="summary-panel" class="summary hidden"></div>
+    </section>
+
+    <aside class="panel">
+      <div class="card form-card">
+        <label for="game-select">Game</label>
+        <select id="game-select"></select>
+
+        <label for="name-input">Your name</label>
+        <input id="name-input" maxlength="32" placeholder="Player name">
+
+        <label for="room-input">Room code</label>
+        <input id="room-input" maxlength="8" placeholder="DUEL">
+
+        <button id="join-btn" type="button">Join Room</button>
+        <p id="join-helper" class="helper">Choose a game, share a room code, and join from two tabs or devices.</p>
+      </div>
+
+      <div class="card status-card">
+        <h2 id="phase-title">Not connected</h2>
+        <p id="phase-text">Connect to a room to start a two-player duel.</p>
+        <div class="presence">
+          <div class="presence-row">
+            <strong id="p1-name">P1</strong>
+            <span id="p1-status">waiting</span>
+          </div>
+          <div class="presence-row">
+            <strong id="p2-name">P2</strong>
+            <span id="p2-status">waiting</span>
+          </div>
+        </div>
+        <div class="scoreband">
+          <div>
+            <span>P1</span>
+            <strong id="p1-total">0.00</strong>
+          </div>
+          <div>
+            <span>P2</span>
+            <strong id="p2-total">0.00</strong>
+          </div>
+        </div>
+      </div>
+
+      <div id="logo-tone-controls" class="card controls-card">
+        <div class="prompt">
+          <p id="prompt-source">-</p>
+          <h2 id="prompt-title">Generate or join a room</h2>
+          <p id="prompt-round">Round 0 of 0</p>
+        </div>
+
+        <div class="slider-row">
+          <span>Hue</span>
+          <output id="hue-value">210</output>
+          <input id="hue" type="range" min="0" max="360" value="210">
+        </div>
+        <div class="slider-row">
+          <span>Saturation</span>
+          <output id="sat-value">18</output>
+          <input id="sat" type="range" min="0" max="100" value="18">
+        </div>
+        <div class="slider-row">
+          <span>Brightness</span>
+          <output id="bri-value">62</output>
+          <input id="bri" type="range" min="0" max="100" value="62">
+        </div>
+
+        <div class="preview-wrap">
+          <div id="preview" class="preview"></div>
+          <p id="preview-text">H 210 | S 18 | B 62</p>
+        </div>
+
+        <div class="actions">
+          <button id="skip-btn" type="button">Skip</button>
+          <button id="lock-btn" type="button">Lock Guess</button>
+          <button id="next-btn" class="hidden" type="button">Next Round</button>
+          <button id="restart-btn" class="hidden" type="button">Restart Match</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script type="module" src="./client.js"></script>
+</body>
+</html>

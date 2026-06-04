@@ -1,0 +1,218 @@
+[
+  {
+    "id": "youtube",
+    "label": "YouTube",
+    "category": "Video",
+    "raw": "generated/raw/youtube.svg",
+    "neutralized": "generated/neutralized/youtube.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "spotify",
+    "label": "Spotify",
+    "category": "Music",
+    "raw": "generated/raw/spotify.svg",
+    "neutralized": "generated/neutralized/spotify.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "netflix",
+    "label": "Netflix",
+    "category": "Streaming",
+    "raw": "generated/raw/netflix.svg",
+    "neutralized": "generated/neutralized/netflix.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "dropbox",
+    "label": "Dropbox",
+    "category": "Cloud",
+    "raw": "generated/raw/dropbox.svg",
+    "neutralized": "generated/neutralized/dropbox.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "figma",
+    "label": "Figma",
+    "category": "Design",
+    "raw": "generated/raw/figma.svg",
+    "neutralized": "generated/neutralized/figma.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "facebook",
+    "label": "Facebook",
+    "category": "Social",
+    "raw": "generated/raw/facebook.svg",
+    "neutralized": "generated/neutralized/facebook.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "mcdonalds",
+    "label": "McDonald's",
+    "category": "Fast food",
+    "raw": "generated/raw/mcdonalds.svg",
+    "neutralized": "generated/neutralized/mcdonalds.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "hsbc",
+    "label": "HSBC",
+    "category": "Banking",
+    "raw": "raw/hsbc.svg",
+    "neutralized": "neutralized/hsbc.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #DB0011 neutralized for gameplay."
+  },
+  {
+    "id": "apple",
+    "label": "Apple",
+    "category": "Technology",
+    "raw": "generated/raw/apple.svg",
+    "neutralized": "generated/neutralized/apple.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "discord",
+    "label": "Discord",
+    "category": "Community",
+    "raw": "generated/raw/discord.svg",
+    "neutralized": "generated/neutralized/discord.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "airbnb",
+    "label": "Airbnb",
+    "category": "Travel",
+    "raw": "generated/raw/airbnb.svg",
+    "neutralized": "generated/neutralized/airbnb.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "ryanair",
+    "label": "Ryanair",
+    "category": "Airline",
+    "raw": "raw/ryanair.svg",
+    "neutralized": "neutralized/ryanair.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #214198 neutralized for gameplay."
+  },
+  {
+    "id": "singapore_airlines",
+    "label": "Singapore Airlines",
+    "category": "Airline",
+    "raw": "raw/sia.svg",
+    "neutralized": "neutralized/singapore_airlines.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #FCB130 neutralized for gameplay."
+  },
+  {
+    "id": "deloitte",
+    "label": "Deloitte",
+    "category": "Consulting",
+    "raw": "raw/deloitte.svg",
+    "neutralized": "neutralized/deloitte.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #86BC24 neutralized for gameplay."
+  },
+  {
+    "id": "ey",
+    "label": "EY",
+    "category": "Consulting",
+    "raw": "raw/ey.svg",
+    "neutralized": "neutralized/ey.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #FFE600 neutralized for gameplay."
+  },
+  {
+    "id": "kpmg",
+    "label": "KPMG",
+    "category": "Consulting",
+    "raw": "raw/kpmg.svg",
+    "neutralized": "neutralized/kpmg.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #003087 neutralized for gameplay."
+  },
+  {
+    "id": "pwc",
+    "label": "PwC",
+    "category": "Consulting",
+    "raw": "raw/pwc-2025.svg",
+    "neutralized": "neutralized/pwc.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #FD5108 neutralized for gameplay."
+  },
+  {
+    "id": "mckinsey",
+    "label": "McKinsey & Company",
+    "category": "Consulting",
+    "raw": "raw/mckinsey.svg",
+    "neutralized": "neutralized/mckinsey.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #24477F neutralized for gameplay."
+  },
+  {
+    "id": "bain",
+    "label": "Bain & Company",
+    "category": "Consulting",
+    "raw": "raw/bain.svg",
+    "neutralized": "neutralized/bain.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #CB2026 neutralized for gameplay."
+  },
+  {
+    "id": "bcg",
+    "label": "Boston Consulting Group",
+    "category": "Consulting",
+    "raw": "raw/bcg.svg",
+    "neutralized": "neutralized/bcg.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #00522E neutralized for gameplay."
+  },
+  {
+    "id": "nhs",
+    "label": "NHS",
+    "category": "Health",
+    "raw": "raw/nhs.svg",
+    "neutralized": "neutralized/nhs.svg",
+    "status": "source",
+    "notes": "Source SVG asset. Target color #005EB8 neutralized for gameplay."
+  },
+  {
+    "id": "flag_uk",
+    "label": "United Kingdom",
+    "category": "Flag",
+    "raw": "generated/raw/flag_uk.svg",
+    "neutralized": "generated/neutralized/flag_uk.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "flag_singapore",
+    "label": "Singapore",
+    "category": "Flag",
+    "raw": "generated/raw/flag_singapore.svg",
+    "neutralized": "generated/neutralized/flag_singapore.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  },
+  {
+    "id": "flag_malaysia",
+    "label": "Malaysia",
+    "category": "Flag",
+    "raw": "generated/raw/flag_malaysia.svg",
+    "neutralized": "generated/neutralized/flag_malaysia.svg",
+    "status": "generated",
+    "notes": "Current in-app generated logo/flag treatment. Review this one manually for fidelity."
+  }
+]
